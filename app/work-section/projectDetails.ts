@@ -45,13 +45,13 @@ export const devProjects = [
   },
   {
     id: 3,
-    name: "Glyph",
+    name: "Tunnelvision",
     description:
-      "Your all-in-one, browser-based solution for complete PDF management, designed for simplicity and power.",
-    technologies: ["React", "Javascript", "PDFgen"],
-    github: "https://github.com/rainboestrykr/glyph-pdf",
-    demo: "https://glyph-pdf.vercel.app/",
-    image: require(".//../../public/projects/glyph-pdf.gif"),
+      "Create tunnel vision literally with a macOS menu bar app that helps you focus by dimming everything except your active window.",
+    technologies: ["Swift", "SwiftKit", "AppKit"],
+    github: "https://github.com/rainboestrykr/tunnelvision",
+    demo: "https://tunnelvision-mac.vercel.app/",
+    image: require(".//../../public/projects/tunnelvision.gif"),
     available: true,
   },
   {
